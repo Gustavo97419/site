@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO e Descrição -->
+  <meta name="description" content="Exemplos e explicações sobre as propriedades de position no CSS: static, absolute, fixed e relative.">
+
+  <!-- Fontes Google (otimizado, sem duplicação) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Título -->
+  <title>Positions no CSS</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#static">Position: static</a></li>
+          <li><a href="#absolute">Position: absolute</a></li>
+          <li><a href="#fixed">Position: fixed</a></li>
+          <li><a href="#relative">Position: relative</a></li>
+        </ul>
+      </nav>
+      <h1>Positions no CSS</h1>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section id="static">
+      <h2>Position: static</h2>
+      <p><strong>É o padrão de todos os elementos HTML.</strong>O valor static é o padrão aplicado a todos os elementos HTML. Quando um elemento tem position: static, ele é posicionado de acordo com o fluxo normal da página, ou seja, ele aparece na ordem em que foi escrito no HTML, sem deslocamento. As propriedades de posicionamento como top, left, right e bottom não têm efeito nesse caso. Esse tipo de posicionamento é ideal quando você quer que os elementos se comportem naturalmente, seguindo o layout padrão.</p>
+    </section>
+
+    <section id="absolute">
+      <h2>Position: absolute</h2>
+      <p>O elemento se posiciona em relação ao primeiro elemento pai que tiver position diferente de static, ou ao body se não houver.Quando um elemento tem position: relative, ele ainda faz parte do fluxo normal da página, mas agora pode ser deslocado em relação à sua posição original usando as propriedades top, left, right e bottom. Esse deslocamento não afeta os outros elementos, ou seja, eles continuam se comportando como se o elemento ainda estivesse na sua posição original. Esse tipo de posicionamento é muito usado para criar pequenas movimentações ou para definir uma referência a elementos posicionados de forma absoluta dentro dele.</p>
+    </section>
+
+    <section id="fixed">
+      <h2>Position: fixed</h2>
+      <p>Fica fixo na tela, mesmo quando a página é rolada. Usa como referência a viewport.O valor absolute retira o elemento completamente do fluxo normal da página, fazendo com que os outros elementos se comportem como se ele não existisse. Um elemento com position: absolute é posicionado em relação ao seu ancestral mais próximo que tenha uma posição diferente de static (geralmente um elemento relative, absolute ou fixed). Caso não exista um ancestral posicionado, ele será posicionado em relação à janela do navegador (viewport). Isso dá muito controle sobre a posição exata do elemento na página.</p>
+    </section>
+
+    <section id="relative">
+      <h2>Position: relative</h2>
+      <p>O ponto de partida é o próprio elemento. Pode usar as propriedades <code>top</code>, <code>bottom</code>, <code>left</code>, <code>right</code> e <code>z-index</code>.O valor fixed também remove o elemento do fluxo normal da página, mas a diferença é que ele é posicionado em relação à janela de visualização (viewport) e não se move quando o usuário rola a página. Ou seja, ele permanece fixo no mesmo lugar da tela, independentemente do scroll. Esse tipo de posicionamento é muito utilizado para criar menus fixos, cabeçalhos flutuantes ou botões de ação que devem estar sempre visíveis.</p>
+      <div></div>
+      <div></div>
+      <div></div>
+    </section>
+  </main>
+</body>
+</html>
